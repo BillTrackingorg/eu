@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://billtracking.org/eu/b/2026-0392-cod</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2026-0389-cod</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2026-0388-cod</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2026-0387-cod</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2026-0386-cod</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2026-0385-cod</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2023-0132-cod</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0260-cns</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0404-cod</loc><lastmod>2026-12-04</lastmod></url>
@@ -53,7 +59,7 @@
   <url><loc>https://billtracking.org/eu/b/2026-0340-cod</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0329-cod</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0324-cod</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://billtracking.org/eu/b/2025-0419-cod</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2025-0419-cod</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0399-cod</loc><lastmod>2026-09-16</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0210-cod</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0059-cod</loc><lastmod>2026-12-07</lastmod></url>
@@ -127,5 +133,6 @@
   <url><loc>https://billtracking.org/eu/b/2025-0407-cod</loc><lastmod>2026-07-17</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0348-cns</loc><lastmod>2026-08-03</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0390-app</loc><lastmod>2026-07-17</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2024-0670-cod</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2023-0439-cod</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
