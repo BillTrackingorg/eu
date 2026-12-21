@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://billtracking.org/eu/b/2025-0395-cod</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2025-0235-cod</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0238-cod</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0410-cod</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0068-cod</loc><lastmod>2026-12-17</lastmod></url>
@@ -39,13 +40,16 @@
   <url><loc>https://billtracking.org/eu/b/2026-0398-cod</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0397-cod</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0383-cod</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://billtracking.org/eu/b/2025-0235-cod</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0384-cod</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0382-cod</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2026-0084-cod</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2025-0400-cod</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2025-0393-cod</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0363-cod</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0346-cod</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0358-cod</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0357-cod</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2026-0301-cod</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0308-cod</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0241-cod</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0396-cod</loc><lastmod>2026-10-22</lastmod></url>
@@ -77,6 +81,7 @@
   <url><loc>https://billtracking.org/eu/b/2025-0358-cod</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2023-0132-cod</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2023-0131-cod</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://billtracking.org/eu/b/2025-0847-cod</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0377-cod</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0374-cod</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0373-cod</loc><lastmod>2026-12-03</lastmod></url>
@@ -84,7 +89,6 @@
   <url><loc>https://billtracking.org/eu/b/2026-0324-cod</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0290-cod</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0399-cod</loc><lastmod>2026-09-16</lastmod></url>
-  <url><loc>https://billtracking.org/eu/b/2025-0393-cod</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0134-cod</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0376-cod</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0349-cod</loc><lastmod>2026-12-02</lastmod></url>
@@ -108,8 +112,6 @@
   <url><loc>https://billtracking.org/eu/b/2025-0227-cod</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0264-cod</loc><lastmod>2026-09-09</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0329-cod</loc><lastmod>2026-10-23</lastmod></url>
-  <url><loc>https://billtracking.org/eu/b/2026-0084-cod</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://billtracking.org/eu/b/2025-0400-cod</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0364-app</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0223-cod</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0255-cod</loc><lastmod>2026-11-13</lastmod></url>
@@ -138,7 +140,6 @@
   <url><loc>https://billtracking.org/eu/b/2025-0361-cod</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0313-app</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2013-0072-cod</loc><lastmod>2026-10-02</lastmod></url>
-  <url><loc>https://billtracking.org/eu/b/2026-0301-cod</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2026-0229-cod</loc><lastmod>2026-07-29</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2023-0156-cod</loc><lastmod>2026-09-23</lastmod></url>
   <url><loc>https://billtracking.org/eu/b/2025-0265-cns</loc><lastmod>2026-09-17</lastmod></url>
